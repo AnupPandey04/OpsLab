@@ -1,0 +1,10 @@
+{
+  "name": "opslab",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Browser-based INT378 cloud and DevOps exam practice",
+  "scripts": {
+    "test": "node check.mjs && node exam-check.mjs"
+  }
+}

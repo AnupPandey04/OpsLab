@@ -1,0 +1,40 @@
+const paths={
+ screen:"M3 4h18v13H3zM8 21h8M12 17v4",grid:"M3 3h6v6H3zm12 0h6v6h-6zM3 15h6v6H3zm12 0h6v6h-6z",folder:"M2 5h7l2 2h11v13H2Z",user:"M16 8a4 4 0 1 1-8 0 4 4 0 1 1 8 0M5 21v-2a7 6 0 0 1 14 0v2",minor:"M3 6h18M3 12h18M3 18h18",radio:"M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0",shield:"M12 2 3 6v5q0 7 9 11 9-4 9-11V6ZM8 12l3 3 5-6",chip:"M5 5h14v14H5ZM9 9h6v6H9ZM9 2v3m6-3v3M9 19v3m6-3v3M2 9h3m-3 6h3m14-6h3m-3 6h3",cash:"M16 7c-1-3-8-3-8 1 0 5 8 2 8 7 0 4-7 4-8 1M12 2v3m0 13v3M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0",key:"M16 14a6 6 0 1 0-6-6l-8 8v5h5v-3h3v-3h3l1-1zM16 7h1",lambda:"M5 3h5l7 16h3M11 7 4 19",code:"m8 6-6 6 6 6m8-12 6 6-6 6M14 3l-4 18",
+ endterm:'M8 5H6a2 2 0 0 0-2 2v13q0 2 2 2h12q2 0 2-2V7q0-2-2-2h-2M9 2h6l1 5H8Zm-1 12 3 3 5-6',
+ viva:'M21 11a9 8 0 0 1-9 8 10 10 0 0 1-4-.7L3 21l1.4-5.6A8 8 0 0 1 3 11a9 8 0 0 1 18 0ZM8 11h.2M12 11h.2M16 11h.2',
+ search:'M18 10.5a7.5 7.5 0 1 1-15 0 7.5 7.5 0 0 1 15 0Zm-2.3 5.2L21 21',
+ calendar:'M5 5h14q2 0 2 2v12q0 2-2 2H5q-2 0-2-2V7q0-2 2-2ZM7 3v4m10-4v4M3 10h18M7 14h1m3 0h1m3 0h1m-9 3h1m3 0h1',
+ shuffle:'M3 6h2c6 0 7 12 13 12h3m-3-3 3 3-3 3M3 18h2q3 0 5-4m4-5q2-3 4-3h3m-3-3 3 3-3 3',
+ labs:'M9 3h6M10 3v6l-6 10q-.7 2 2 2h12q2.7 0 2-2L14 9V3M7 14h10',
+ pipeline:'M5 3v12M5 16a3 3 0 1 0 0 6 3 3 0 1 0 0-6M19 2a3 3 0 1 0 0 6 3 3 0 1 0 0-6M8 18q11 0 11-10',
+ trouble:'M8 7a4 4 0 1 1 8 0M6 14v-3a6 6 0 0 1 12 0v3a6 6 0 1 1-12 0ZM8 8 4 5m12 3 4-3M6 12H2m16 0h4M7 17l-4 3m14-3 4 3M12 13v7',
+ progress:'M4 20v-8m7 8V4m7 16V8',layers:'m12 3 10 5-10 5L2 8Zm-10 9 10 5 10-5M2 16l10 5 10-5',
+ down:'m6 9 6 6 6-6',right:'m9 6 6 6-6 6',left:'m15 6-6 6 6 6',check:'m5 12 4 4L19 6',
+ book:'M12 6C9 4 5 4 2 5v14c3-1 7-1 10 1 3-2 7-2 10-1V5c-3-1-7-1-10 1Zm0 1v12',
+ clock:'M21 12a9 9 0 1 1-18 0 9 9 0 1 1 18 0ZM12 7v5l3 2',
+ hint:'M9 17c0-4-4-4-4-9a7 7 0 0 1 14 0c0 5-4 5-4 9Zm1 4h4',
+ copy:'M10 9h9a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-9a2 2 0 0 1-2-2v-8a2 2 0 0 1 2-2ZM15 6V5q0-2-2-2H5Q3 3 3 5v9q0 2 2 2h.5',
+ reset:'M3 10a9 9 0 1 1 1.8 7M3 4v6h6',expand:'M3 9V3h6m6 0h6v6M3 15v6h6m6 0h6v-6',shrink:'M9 3v6H3M15 3v6h6M9 21v-6H3m12 6v-6h6',
+ play:'M6 4.5a1.5 1.5 0 0 1 2.3-1.2L20 10.7a1.5 1.5 0 0 1 0 2.6L8.3 20.7A1.5 1.5 0 0 1 6 19.5Z',
+ stop:'M5 5h14v14H5Z',terminal:'m4 6 6 6-6 6m9 0h7',state:'M3 6a9 3.5 0 1 0 18 0 9 3.5 0 1 0-18 0Zm0 0v12c0 4.6 18 4.6 18 0V6M3 12c0 4.6 18 4.6 18 0',
+ clear:'M4 6h16m-11 0V3h6v3M6 6l1 15h10l1-15m-8 4v7m4-7v7',
+ close:'m6 6 12 12M6 18 18 6', info:'M21 12a9 9 0 1 1-18 0 9 9 0 1 1 18 0ZM12 11v5m0-9v.3',
+ lock:'M7 10V7a5 5 0 0 1 10 0v3M6 10h12q2 0 2 2v7q0 2-2 2H6q-2 0-2-2v-7q0-2 2-2Zm6 5v2',
+ circle:'M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0ZM8 12l3 3 5-6',
+ save:'M8 18H6A5 5 0 0 1 5 8a7 7 0 0 1 13 1 4.5 4.5 0 0 1 1 9h-1m-9-3 3 3 5-6',
+ list:'M4 6h.5M4 12h.5M4 18h.5M9 6h11M9 12h11M9 18h11',
+ alert:'M12 8v5m0 4v.1M10.3 4Q12 1 13.7 4L22 19q1 2-2 2H4q-3 0-2-2Z',
+ file:'M14 2H5v20h14V7ZM14 2v6h5M9 13h6M9 17h5',
+ box:'m12 2 9 5v10l-9 5-9-5V7ZM3 7l9 5 9-5m-9 5v10M7.5 4.5l9 5',
+ trophy:'M6 3h12v6a6 6 0 0 1-12 0ZM6 5H2c0 5 1.7 7 5 7m11-7h4q0 7-5 7m-5 3v6M7 21h10',
+}
+export const icon=(key,size=18)=>`<svg class="icon i-${key}" width="${size}" height="${size}" viewBox="0 0 24 24" fill="${['play','stop'].includes(key)?'currentColor':'none'}" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="${key==='progress'?2.5:1.8}" aria-hidden="true"><path d="${paths[key]}"/></svg>`
+const logos=[
+ '<path fill="#7b42f2" d="M2 2v11l8 4.6v-11ZM11.6 7.5v11l8 4.6v-11Zm0 12.8v10.9l8 4.7V24.7Z"/><path fill="#5126b9" d="M29.3 6.6v11l-8 4.6v-11Z" transform="translate(-.4 .9)"/>',
+ '<path fill="#1689ed" d="M2 17h23q-1-5 2-7 3 2 3 5 3-1 6 1-1 3-6 3-3 11-15 11Q3 30 2 17ZM4 12.5h4v3.6H4Zm5 0h4v3.6H9Zm5 0h4v3.6h-4Zm5 0h4v3.6h-4ZM9 8h4v3.6H9Zm5 0h4v3.6h-4Zm0-4.5h4v3.6h-4Z"/><circle cx="8" cy="20" r="1" fill="white"/>',
+ '<ellipse cx="17.5" cy="18" rx="14.7" ry="17" fill="#d94643" stroke="#252c32" stroke-width="1.4"/><path d="M8 29Q14 21 24 23l5 6-9 6-8-1Z" fill="#eff6f9" stroke="#293642" stroke-width="1.2"/><path d="m11 16-1-8q3-8 12-5 9 3 6 14l-3 6q-6 5-12-1-6 0-5-5Z" fill="#f6d2b7" stroke="#222d37" stroke-width="1.4"/><path d="M9 15Q4 4 18 2q6-1 9 5l-5-1-5 3-2-3-2 8Z" fill="#fefefe" stroke="#212d35" stroke-width="1.2"/><path d="m16 12 4-1m4-1 3 1m-9 4v1m7-2v1m-4-1-1 4 3 1m-6 1q3 3 7 1m-9 5 5 2 5-3 1 5-6-1-4 3Z" fill="#cd3438" stroke="#283138" stroke-width="1.5" stroke-linecap="round"/>',
+ '<text x=".2" y="21.4" fill="#222f3e" font-size="18" font-family="Inter,Arial" font-weight="600" letter-spacing="-1.1">aws</text><path d="M3 24Q17 34 31 24m-4-.5 5-1-1.5 5" stroke="#f59813" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>',
+ '<circle cx="18" cy="18" r="16.7" fill="#ed5b30"/><path fill="#fff" d="M7 20c-2-6 4-9 3-13 4 2 1 8 4 8 2-3-2-6 3-11 0 6 5 7 3 12 5-3 0-6 5-9-1 5 6 9 3 13ZM8 22h20l-4 3H12Zm6 5h8a4 4 0 0 1-8 0Z"/>',
+ '<path fill="#fa8721" d="M34 14q-4-8-13-10l-4-4-3 5-7-1-1 6-5 2 2 5-2 5 4 2 2 6 4-1q11 10 19-2c6-9-3-18-11-15-8 2-7 14 0 14 6 0 6-7 2-8q-4-1-4 3 2-2 4 0 0 3-3 2c-5-3 1-12 8-6 7 9-8 17-15 7C4 13 20 1 34 14Z"/><path d="M3 17q2-11 14-13l4 1Q9 6 7 20L4 24Z" fill="#ffaf25"/>'
+]
+export const logo=(i,size=24)=>`<svg class="logo logo-${i}" width="${size}" height="${size}" viewBox="${i===0?'-2 0 36 36':'0 0 36 36'}" aria-hidden="true">${logos[i]}</svg>`
